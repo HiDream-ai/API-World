@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-world"
+version = "1.0.0"
+description = "Modeling harness for Agent-Driven Virtual-World Simulation in API World Model"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+authors = [
+  {name = "API World Model contributors"},
+]
+keywords = ["world-model", "godot", "physics-simulation", "coding-agent", "semantic-rollout"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["Pillow>=9.1", "numpy", "opencv-python-headless", "scipy", "imageio-ffmpeg"]
+
+[project.urls]
+Homepage = "https://github.com/HiDream-ai/API-World"
+Repository = "https://github.com/HiDream-ai/API-World"
+Issues = "https://github.com/HiDream-ai/API-World/issues"
+
+[project.scripts]
+wa = "api_world.__main__:main"
+
+[tool.setuptools]
+packages = ["api_world"]
+
+[tool.setuptools.package-data]
+api_world = ["templates/godot/*.gd", "templates/godot/*.gdshader", "templates/godot/*.tscn", "templates/godot/*.godot", "templates/physics/*.py", "templates/physics/*.gd", "templates/physics/LICENSE.genesis"]

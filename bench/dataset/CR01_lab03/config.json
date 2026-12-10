@@ -1,0 +1,19 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "CR01_lab03_01": {
+      "duration_seconds": 1.625
+    },
+    "CR01_lab03_02": {
+      "duration_seconds": 3.041667
+    },
+    "CR01_lab03_03": {
+      "duration_seconds": 4.458333
+    },
+    "CR01_lab03_04": {
+      "duration_seconds": 3.041667
+    }
+  }
+}

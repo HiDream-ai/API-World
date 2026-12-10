@@ -1,0 +1,290 @@
+{
+  "scene_id": "PF02_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/PF02_everyday/first_frame.png",
+  "image_sha256": "2862e5e8ccda876776e82f2173b34927ded4324f753d5bd1ffc6a217152bbe45",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "diameter",
+        "points_px": [
+          [
+            408,
+            106
+          ],
+          [
+            408,
+            138
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "ball",
+        "bbox_px": [
+          392,
+          106,
+          424,
+          138
+        ],
+        "seed_px": [
+          408.0,
+          122.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              403,
+              106
+            ],
+            [
+              402,
+              107
+            ],
+            [
+              401,
+              107
+            ],
+            [
+              400,
+              108
+            ],
+            [
+              399,
+              108
+            ],
+            [
+              397,
+              110
+            ],
+            [
+              396,
+              110
+            ],
+            [
+              396,
+              111
+            ],
+            [
+              394,
+              113
+            ],
+            [
+              394,
+              114
+            ],
+            [
+              393,
+              115
+            ],
+            [
+              393,
+              117
+            ],
+            [
+              392,
+              118
+            ],
+            [
+              392,
+              125
+            ],
+            [
+              393,
+              126
+            ],
+            [
+              393,
+              129
+            ],
+            [
+              395,
+              131
+            ],
+            [
+              395,
+              132
+            ],
+            [
+              397,
+              134
+            ],
+            [
+              398,
+              134
+            ],
+            [
+              399,
+              135
+            ],
+            [
+              400,
+              135
+            ],
+            [
+              401,
+              136
+            ],
+            [
+              414,
+              136
+            ],
+            [
+              415,
+              135
+            ],
+            [
+              416,
+              135
+            ],
+            [
+              417,
+              134
+            ],
+            [
+              418,
+              134
+            ],
+            [
+              418,
+              133
+            ],
+            [
+              421,
+              130
+            ],
+            [
+              421,
+              129
+            ],
+            [
+              422,
+              128
+            ],
+            [
+              422,
+              124
+            ],
+            [
+              423,
+              123
+            ],
+            [
+              423,
+              119
+            ],
+            [
+              422,
+              118
+            ],
+            [
+              422,
+              116
+            ],
+            [
+              421,
+              115
+            ],
+            [
+              421,
+              113
+            ],
+            [
+              417,
+              109
+            ],
+            [
+              416,
+              109
+            ],
+            [
+              414,
+              107
+            ],
+            [
+              412,
+              107
+            ],
+            [
+              411,
+              106
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 806,
+          "mask_bbox_px": [
+            392,
+            106,
+            423,
+            136
+          ],
+          "contours_sha256": "d9e50bb4e00e0bea3c5d3424ff359e546cae7c25571aa1ea1405eff71ce15aea"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [
+      {
+        "id": "ground",
+        "points_px": [
+          [
+            137,
+            445
+          ],
+          [
+            680,
+            445
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "b391c32a884aebc565c8a5049d1b9a28fefd58ba2faeeb0406871043f842c351",
+    "numeric_objects_by_variant": {
+      "1": [
+        "ball"
+      ],
+      "2": [
+        "ball"
+      ],
+      "3": [
+        "ball"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

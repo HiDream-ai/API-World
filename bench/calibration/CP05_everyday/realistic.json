@@ -1,0 +1,353 @@
+{
+  "scene_id": "CP05_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/CP05_everyday/first_frame.png",
+  "image_sha256": "7445ee53ffdb146865ccff99387d85d9bbf4b474fb2ea4d3711ef2df290183c5",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "water_depth_stone",
+        "points_px": [
+          [
+            334,
+            66
+          ],
+          [
+            334,
+            438
+          ]
+        ],
+        "visible": true,
+        "coplanar": true,
+        "objects": [
+          "stone"
+        ]
+      },
+      {
+        "id": "water_depth_cork",
+        "points_px": [
+          [
+            548,
+            66
+          ],
+          [
+            548,
+            438
+          ]
+        ],
+        "visible": true,
+        "coplanar": true,
+        "objects": [
+          "cork"
+        ]
+      }
+    ],
+    "objects": [
+      {
+        "id": "stone",
+        "bbox_px": [
+          320,
+          239,
+          348,
+          269
+        ],
+        "seed_px": [
+          334.0,
+          254.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              330,
+              241
+            ],
+            [
+              329,
+              242
+            ],
+            [
+              327,
+              242
+            ],
+            [
+              325,
+              244
+            ],
+            [
+              324,
+              244
+            ],
+            [
+              322,
+              246
+            ],
+            [
+              322,
+              247
+            ],
+            [
+              321,
+              248
+            ],
+            [
+              321,
+              258
+            ],
+            [
+              322,
+              259
+            ],
+            [
+              322,
+              261
+            ],
+            [
+              325,
+              264
+            ],
+            [
+              326,
+              264
+            ],
+            [
+              327,
+              265
+            ],
+            [
+              328,
+              265
+            ],
+            [
+              329,
+              266
+            ],
+            [
+              337,
+              266
+            ],
+            [
+              338,
+              265
+            ],
+            [
+              339,
+              265
+            ],
+            [
+              340,
+              264
+            ],
+            [
+              341,
+              264
+            ],
+            [
+              345,
+              260
+            ],
+            [
+              345,
+              259
+            ],
+            [
+              346,
+              258
+            ],
+            [
+              346,
+              249
+            ],
+            [
+              345,
+              248
+            ],
+            [
+              345,
+              247
+            ],
+            [
+              344,
+              246
+            ],
+            [
+              344,
+              245
+            ],
+            [
+              343,
+              244
+            ],
+            [
+              342,
+              244
+            ],
+            [
+              340,
+              242
+            ],
+            [
+              338,
+              242
+            ],
+            [
+              337,
+              241
+            ]
+          ]
+        ],
+        "sam_box_prompt": true,
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 562,
+          "mask_bbox_px": [
+            321,
+            241,
+            346,
+            266
+          ],
+          "contours_sha256": "f919b7bfeb1a73c5e45b6d369daf577f2129b92e754df3030d259d2fd561595c"
+        }
+      },
+      {
+        "id": "cork",
+        "bbox_px": [
+          533,
+          239,
+          561,
+          269
+        ],
+        "seed_px": [
+          547.0,
+          254.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              535,
+              241
+            ],
+            [
+              534,
+              242
+            ],
+            [
+              534,
+              264
+            ],
+            [
+              535,
+              265
+            ],
+            [
+              535,
+              266
+            ],
+            [
+              540,
+              266
+            ],
+            [
+              541,
+              267
+            ],
+            [
+              553,
+              267
+            ],
+            [
+              554,
+              266
+            ],
+            [
+              558,
+              266
+            ],
+            [
+              559,
+              265
+            ],
+            [
+              559,
+              253
+            ],
+            [
+              560,
+              252
+            ],
+            [
+              560,
+              242
+            ],
+            [
+              559,
+              241
+            ]
+          ]
+        ],
+        "sam_box_prompt": true,
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 696,
+          "mask_bbox_px": [
+            534,
+            241,
+            560,
+            267
+          ],
+          "contours_sha256": "a47428c37f31810ff023eed8908b6d821fb093bc0a229369ccf86d6679e58945"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": []
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "02eff4d0f4ca7ceb19c1791bd6fb5d875af40215e97d01288fa154ac20e87a0f",
+    "numeric_objects_by_variant": {
+      "1": [
+        "cork",
+        "stone"
+      ],
+      "2": [
+        "cork",
+        "stone"
+      ],
+      "3": [
+        "cork",
+        "stone"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

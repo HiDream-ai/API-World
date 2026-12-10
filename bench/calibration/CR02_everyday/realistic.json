@@ -1,0 +1,196 @@
+{
+  "scene_id": "CR02_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/CR02_everyday/first_frame.png",
+  "image_sha256": "3e62d876102c320882750518a24b50ebba3da7d0412c1bbf17c45caeb6e3c422",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "block",
+        "points_px": [
+          [
+            168,
+            245
+          ],
+          [
+            191,
+            245
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "red",
+        "bbox_px": [
+          82,
+          236,
+          100,
+          254
+        ],
+        "seed_px": [
+          91.0,
+          245.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              87,
+              236
+            ],
+            [
+              83,
+              240
+            ],
+            [
+              83,
+              241
+            ],
+            [
+              82,
+              242
+            ],
+            [
+              82,
+              246
+            ],
+            [
+              83,
+              247
+            ],
+            [
+              83,
+              249
+            ],
+            [
+              86,
+              252
+            ],
+            [
+              87,
+              252
+            ],
+            [
+              88,
+              253
+            ],
+            [
+              91,
+              253
+            ],
+            [
+              92,
+              252
+            ],
+            [
+              94,
+              252
+            ],
+            [
+              95,
+              251
+            ],
+            [
+              95,
+              250
+            ],
+            [
+              97,
+              248
+            ],
+            [
+              97,
+              246
+            ],
+            [
+              98,
+              245
+            ],
+            [
+              98,
+              242
+            ],
+            [
+              97,
+              241
+            ],
+            [
+              97,
+              240
+            ],
+            [
+              94,
+              237
+            ],
+            [
+              93,
+              237
+            ],
+            [
+              92,
+              236
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 233,
+          "mask_bbox_px": [
+            82,
+            236,
+            98,
+            253
+          ],
+          "contours_sha256": "0042af56be67e3a41c9ca188085e83464da8f102cb20ae588576a3a71b93fc2c"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "333887d4430a33fd898678b98979b20f07aacc4682ba489cb965260a8e2334ef",
+    "numeric_objects_by_variant": {
+      "1": [
+        "red"
+      ],
+      "2": [
+        "red"
+      ],
+      "3": [
+        "red"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

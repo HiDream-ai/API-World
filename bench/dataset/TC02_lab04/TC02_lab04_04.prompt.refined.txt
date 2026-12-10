@@ -1,0 +1,1 @@
+Keep the camera fixed. The red slider waits at rest on the left side of the straight, horizontal track until t=2 s. It then starts moving right and keeps moving for 2.5 s, covering the 0.60 m from its starting center to the finish line. At t=4.5 s it comes to a stop with its center aligned with the finish line.

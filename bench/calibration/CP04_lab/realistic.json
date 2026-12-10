@@ -1,0 +1,396 @@
+{
+  "scene_id": "CP04_lab",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/CP04_lab/first_frame.png",
+  "image_sha256": "b17f2ac6ca3e13d164a660d376cfca3f7e268d3afafce7727d4277ca811eed66",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "stone_height",
+        "points_px": [
+          [
+            470.5,
+            76
+          ],
+          [
+            470.5,
+            100
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "stone",
+        "bbox_px": [
+          456,
+          76,
+          485,
+          100
+        ],
+        "seed_px": [
+          470.5,
+          88.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              463,
+              78
+            ],
+            [
+              457,
+              84
+            ],
+            [
+              457,
+              87
+            ],
+            [
+              456,
+              88
+            ],
+            [
+              456,
+              90
+            ],
+            [
+              457,
+              91
+            ],
+            [
+              457,
+              93
+            ],
+            [
+              458,
+              94
+            ],
+            [
+              458,
+              95
+            ],
+            [
+              459,
+              96
+            ],
+            [
+              459,
+              97
+            ],
+            [
+              460,
+              98
+            ],
+            [
+              461,
+              98
+            ],
+            [
+              462,
+              99
+            ],
+            [
+              465,
+              99
+            ],
+            [
+              466,
+              100
+            ],
+            [
+              473,
+              100
+            ],
+            [
+              474,
+              99
+            ],
+            [
+              479,
+              99
+            ],
+            [
+              480,
+              98
+            ],
+            [
+              480,
+              96
+            ],
+            [
+              481,
+              95
+            ],
+            [
+              481,
+              91
+            ],
+            [
+              482,
+              90
+            ],
+            [
+              482,
+              85
+            ],
+            [
+              480,
+              83
+            ],
+            [
+              480,
+              82
+            ],
+            [
+              479,
+              81
+            ],
+            [
+              478,
+              81
+            ],
+            [
+              476,
+              79
+            ],
+            [
+              475,
+              79
+            ],
+            [
+              474,
+              78
+            ]
+          ]
+        ],
+        "sam_box_prompt": true,
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 507,
+          "mask_bbox_px": [
+            456,
+            78,
+            482,
+            100
+          ],
+          "contours_sha256": "1a01347d3e841f570117573ccc25d5f60d390c2f778ea7be21555365f42ef542"
+        }
+      },
+      {
+        "id": "feather",
+        "bbox_px": [
+          357,
+          76,
+          377,
+          101
+        ],
+        "seed_px": [
+          367.0,
+          88.5
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              364,
+              78
+            ],
+            [
+              363,
+              79
+            ],
+            [
+              362,
+              79
+            ],
+            [
+              362,
+              80
+            ],
+            [
+              358,
+              84
+            ],
+            [
+              358,
+              86
+            ],
+            [
+              357,
+              87
+            ],
+            [
+              357,
+              92
+            ],
+            [
+              356,
+              93
+            ],
+            [
+              357,
+              94
+            ],
+            [
+              357,
+              98
+            ],
+            [
+              358,
+              98
+            ],
+            [
+              359,
+              99
+            ],
+            [
+              363,
+              99
+            ],
+            [
+              364,
+              100
+            ],
+            [
+              368,
+              100
+            ],
+            [
+              369,
+              99
+            ],
+            [
+              371,
+              99
+            ],
+            [
+              372,
+              98
+            ],
+            [
+              373,
+              98
+            ],
+            [
+              374,
+              97
+            ],
+            [
+              374,
+              95
+            ],
+            [
+              375,
+              94
+            ],
+            [
+              375,
+              91
+            ],
+            [
+              374,
+              90
+            ],
+            [
+              374,
+              84
+            ],
+            [
+              372,
+              82
+            ],
+            [
+              372,
+              81
+            ],
+            [
+              369,
+              78
+            ]
+          ]
+        ],
+        "sam_box_prompt": true,
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 354,
+          "mask_bbox_px": [
+            356,
+            78,
+            375,
+            100
+          ],
+          "contours_sha256": "f7e0dcbdd2cc4c25f8258217898455246c394ff3f6392ec87576bf15005ccf54"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [
+      {
+        "id": "ground",
+        "points_px": [
+          [
+            300,
+            410
+          ],
+          [
+            540,
+            410
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "49cbf72889d6d5953e514f4a753b83c4217665d184d63dc2d3d42d38877968be",
+    "numeric_objects_by_variant": {
+      "1": [
+        "feather",
+        "stone"
+      ],
+      "2": [
+        "feather",
+        "stone"
+      ],
+      "3": [
+        "feather",
+        "stone"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

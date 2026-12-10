@@ -1,0 +1,1 @@
+Keep the camera fixed. The green body is 0.20 m long along the direction of travel and 0.16 m wide across it. Side view of a green rigid body on a horizontal track, with a mass of 4 kg. Ignore friction and air resistance. Start from rest. From t=1 s to t=3 s, apply a single constant horizontal force of 3 N to the right. At t=3 s, remove that force, then brake smoothly to a stop.

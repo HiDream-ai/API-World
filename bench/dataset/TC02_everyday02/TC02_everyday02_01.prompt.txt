@@ -1,0 +1,1 @@
+Keep the camera fixed. The red toy train is on a horizontal straight track. The endpoint is the natural end of the platform, 0.60 m from the object’s initial center. Start from rest. At t=2 s, start moving continuously to the right for 1 s. At the end of that movement, align its center with the endpoint and stop.

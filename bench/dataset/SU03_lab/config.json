@@ -1,0 +1,16 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "SU03_lab_01": {
+      "duration_seconds": 8.0
+    },
+    "SU03_lab_02": {
+      "duration_seconds": 8.0
+    },
+    "SU03_lab_03": {
+      "duration_seconds": 8.0
+    }
+  }
+}

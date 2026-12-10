@@ -1,0 +1,16 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "CP01_everyday02_01": {
+      "duration_seconds": 5.166667
+    },
+    "CP01_everyday02_02": {
+      "duration_seconds": 5.166667
+    },
+    "CP01_everyday02_03": {
+      "duration_seconds": 5.166667
+    }
+  }
+}

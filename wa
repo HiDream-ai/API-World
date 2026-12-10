@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -eu
+repo_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+export PYTHONPATH="$repo_dir${PYTHONPATH:+:$PYTHONPATH}"
+if command -v python3 >/dev/null; then
+    exec python3 -m api_world "$@"
+fi
+exec python -m api_world "$@"

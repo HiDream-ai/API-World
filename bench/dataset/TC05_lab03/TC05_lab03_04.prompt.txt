@@ -1,0 +1,1 @@
+Keep the camera fixed. Side view of a straight track. The left endpoint A and right endpoint B are defined by the platforms’ inner vertical end faces, 0.60 m apart. The vehicle center is initially at A. Start from rest. From t=1 s to t=9 s, continuously complete 4 full A→B→A round trips, reversing smoothly when the vehicle center reaches each endpoint. Stop at A at t=9 s.

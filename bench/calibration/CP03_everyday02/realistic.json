@@ -1,0 +1,252 @@
+{
+  "scene_id": "CP03_everyday02",
+  "review_status": "verified",
+  "reviewer": "Visual structure review and production SAM3",
+  "image": "dataset/CP03_everyday02/first_frame.png",
+  "image_sha256": "6ea7f908557fb3409340c7cbdd7ba303780cfcb2a56b408b0ea405cf7bc437db",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "diameter",
+        "points_px": [
+          [
+            415.596,
+            63.8
+          ],
+          [
+            415.596,
+            96.8
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "ball",
+        "bbox_px": [
+          399.596,
+          63.8,
+          431.596,
+          96.8
+        ],
+        "seed_px": [
+          415.596,
+          80.3
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              410.596,
+              64.8
+            ],
+            [
+              409.596,
+              65.8
+            ],
+            [
+              408.596,
+              65.8
+            ],
+            [
+              407.596,
+              66.8
+            ],
+            [
+              406.596,
+              66.8
+            ],
+            [
+              402.596,
+              70.8
+            ],
+            [
+              402.596,
+              71.8
+            ],
+            [
+              401.596,
+              72.8
+            ],
+            [
+              401.596,
+              74.8
+            ],
+            [
+              400.596,
+              75.8
+            ],
+            [
+              400.596,
+              81.8
+            ],
+            [
+              401.596,
+              82.8
+            ],
+            [
+              401.596,
+              85.8
+            ],
+            [
+              402.596,
+              86.8
+            ],
+            [
+              402.596,
+              87.8
+            ],
+            [
+              406.596,
+              91.8
+            ],
+            [
+              407.596,
+              91.8
+            ],
+            [
+              408.596,
+              92.8
+            ],
+            [
+              409.596,
+              92.8
+            ],
+            [
+              410.596,
+              93.8
+            ],
+            [
+              419.596,
+              93.8
+            ],
+            [
+              420.596,
+              92.8
+            ],
+            [
+              421.596,
+              92.8
+            ],
+            [
+              422.596,
+              91.8
+            ],
+            [
+              423.596,
+              91.8
+            ],
+            [
+              427.596,
+              87.8
+            ],
+            [
+              427.596,
+              86.8
+            ],
+            [
+              428.596,
+              85.8
+            ],
+            [
+              428.596,
+              83.8
+            ],
+            [
+              429.596,
+              82.8
+            ],
+            [
+              429.596,
+              74.8
+            ],
+            [
+              428.596,
+              73.8
+            ],
+            [
+              428.596,
+              71.8
+            ],
+            [
+              422.596,
+              65.8
+            ],
+            [
+              420.596,
+              65.8
+            ],
+            [
+              419.596,
+              64.8
+            ]
+          ]
+        ]
+      }
+    ],
+    "points": [],
+    "segments": [
+      {
+        "id": "ground",
+        "points_px": [
+          [
+            200,
+            442
+          ],
+          [
+            625,
+            442
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "annotation_source": {
+    "path": "calibration/CP03_everyday/realistic.json",
+    "sha256": "4410e03d9acf0a10e88653a463a0dd876f588cc7f033ddcea11314ac09cdf327"
+  },
+  "registration": {
+    "method": "edge registration restricted to the apparatus and measured objects",
+    "affine": [
+      [
+        1.0,
+        0.0,
+        -0.404
+      ],
+      [
+        0.0,
+        1.0,
+        -0.2
+      ]
+    ],
+    "edge_correlation": 0.8,
+    "ground_measurement": "top visible edge of wooden receiving base at y=442"
+  },
+  "verified_episode_ids": [
+    "CP03_everyday02_01",
+    "CP03_everyday02_02",
+    "CP03_everyday02_03"
+  ]
+}

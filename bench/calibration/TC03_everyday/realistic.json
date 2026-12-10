@@ -1,0 +1,731 @@
+{
+  "scene_id": "TC03_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/TC03_everyday/first_frame.png",
+  "image_sha256": "48d37773f9d02142cb67421f4b3acfdaf4eb35d5ebc7b17d8fdfdfd254229526",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "red_to_endpoint",
+        "points_px": [
+          [
+            159.0,
+            184
+          ],
+          [
+            580,
+            184
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "red",
+        "bbox_px": [
+          123,
+          152,
+          195,
+          198
+        ],
+        "seed_px": [
+          159.0,
+          175.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              182,
+              150
+            ],
+            [
+              181,
+              151
+            ],
+            [
+              165,
+              151
+            ],
+            [
+              164,
+              152
+            ],
+            [
+              164,
+              154
+            ],
+            [
+              163,
+              155
+            ],
+            [
+              163,
+              157
+            ],
+            [
+              162,
+              158
+            ],
+            [
+              148,
+              158
+            ],
+            [
+              146,
+              156
+            ],
+            [
+              146,
+              155
+            ],
+            [
+              145,
+              154
+            ],
+            [
+              144,
+              154
+            ],
+            [
+              143,
+              153
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              139,
+              155
+            ],
+            [
+              138,
+              155
+            ],
+            [
+              135,
+              158
+            ],
+            [
+              131,
+              158
+            ],
+            [
+              130,
+              159
+            ],
+            [
+              127,
+              159
+            ],
+            [
+              126,
+              160
+            ],
+            [
+              125,
+              160
+            ],
+            [
+              125,
+              161
+            ],
+            [
+              124,
+              162
+            ],
+            [
+              124,
+              188
+            ],
+            [
+              125,
+              189
+            ],
+            [
+              125,
+              190
+            ],
+            [
+              126,
+              190
+            ],
+            [
+              128,
+              192
+            ],
+            [
+              127,
+              193
+            ],
+            [
+              127,
+              194
+            ],
+            [
+              128,
+              195
+            ],
+            [
+              128,
+              196
+            ],
+            [
+              129,
+              197
+            ],
+            [
+              130,
+              197
+            ],
+            [
+              131,
+              198
+            ],
+            [
+              132,
+              198
+            ],
+            [
+              133,
+              199
+            ],
+            [
+              136,
+              199
+            ],
+            [
+              137,
+              200
+            ],
+            [
+              142,
+              200
+            ],
+            [
+              143,
+              199
+            ],
+            [
+              144,
+              199
+            ],
+            [
+              145,
+              198
+            ],
+            [
+              146,
+              198
+            ],
+            [
+              147,
+              197
+            ],
+            [
+              148,
+              197
+            ],
+            [
+              148,
+              196
+            ],
+            [
+              149,
+              195
+            ],
+            [
+              149,
+              193
+            ],
+            [
+              150,
+              192
+            ],
+            [
+              164,
+              192
+            ],
+            [
+              165,
+              191
+            ],
+            [
+              167,
+              191
+            ],
+            [
+              170,
+              194
+            ],
+            [
+              170,
+              195
+            ],
+            [
+              171,
+              196
+            ],
+            [
+              171,
+              197
+            ],
+            [
+              172,
+              197
+            ],
+            [
+              173,
+              198
+            ],
+            [
+              177,
+              198
+            ],
+            [
+              178,
+              199
+            ],
+            [
+              183,
+              199
+            ],
+            [
+              184,
+              198
+            ],
+            [
+              185,
+              198
+            ],
+            [
+              187,
+              196
+            ],
+            [
+              188,
+              196
+            ],
+            [
+              188,
+              195
+            ],
+            [
+              190,
+              193
+            ],
+            [
+              191,
+              193
+            ],
+            [
+              193,
+              191
+            ],
+            [
+              193,
+              180
+            ],
+            [
+              194,
+              179
+            ],
+            [
+              194,
+              175
+            ],
+            [
+              193,
+              174
+            ],
+            [
+              193,
+              160
+            ],
+            [
+              192,
+              159
+            ],
+            [
+              186,
+              159
+            ],
+            [
+              185,
+              158
+            ],
+            [
+              185,
+              152
+            ],
+            [
+              183,
+              150
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 2876,
+          "mask_bbox_px": [
+            124,
+            150,
+            194,
+            200
+          ],
+          "contours_sha256": "2c150f76a5c1d8f12230d946850e78c8e852fb26f31caa2e67136a2cd43922dd"
+        }
+      },
+      {
+        "id": "blue",
+        "bbox_px": [
+          123,
+          266,
+          195,
+          315
+        ],
+        "seed_px": [
+          159.0,
+          290.5
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              165,
+              267
+            ],
+            [
+              163,
+              269
+            ],
+            [
+              163,
+              272
+            ],
+            [
+              162,
+              273
+            ],
+            [
+              148,
+              273
+            ],
+            [
+              145,
+              270
+            ],
+            [
+              145,
+              269
+            ],
+            [
+              143,
+              269
+            ],
+            [
+              142,
+              270
+            ],
+            [
+              140,
+              270
+            ],
+            [
+              136,
+              274
+            ],
+            [
+              135,
+              274
+            ],
+            [
+              134,
+              275
+            ],
+            [
+              128,
+              275
+            ],
+            [
+              127,
+              276
+            ],
+            [
+              125,
+              276
+            ],
+            [
+              124,
+              277
+            ],
+            [
+              124,
+              301
+            ],
+            [
+              123,
+              302
+            ],
+            [
+              124,
+              303
+            ],
+            [
+              124,
+              306
+            ],
+            [
+              127,
+              309
+            ],
+            [
+              127,
+              310
+            ],
+            [
+              128,
+              311
+            ],
+            [
+              128,
+              312
+            ],
+            [
+              129,
+              312
+            ],
+            [
+              130,
+              313
+            ],
+            [
+              130,
+              314
+            ],
+            [
+              132,
+              314
+            ],
+            [
+              133,
+              315
+            ],
+            [
+              143,
+              315
+            ],
+            [
+              144,
+              314
+            ],
+            [
+              145,
+              314
+            ],
+            [
+              149,
+              310
+            ],
+            [
+              150,
+              310
+            ],
+            [
+              151,
+              309
+            ],
+            [
+              164,
+              309
+            ],
+            [
+              165,
+              308
+            ],
+            [
+              166,
+              308
+            ],
+            [
+              167,
+              309
+            ],
+            [
+              168,
+              309
+            ],
+            [
+              169,
+              310
+            ],
+            [
+              169,
+              311
+            ],
+            [
+              171,
+              313
+            ],
+            [
+              172,
+              313
+            ],
+            [
+              174,
+              315
+            ],
+            [
+              186,
+              315
+            ],
+            [
+              186,
+              314
+            ],
+            [
+              189,
+              311
+            ],
+            [
+              189,
+              310
+            ],
+            [
+              191,
+              308
+            ],
+            [
+              192,
+              308
+            ],
+            [
+              193,
+              307
+            ],
+            [
+              194,
+              307
+            ],
+            [
+              193,
+              306
+            ],
+            [
+              193,
+              276
+            ],
+            [
+              192,
+              275
+            ],
+            [
+              187,
+              275
+            ],
+            [
+              185,
+              273
+            ],
+            [
+              185,
+              268
+            ],
+            [
+              184,
+              267
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 2910,
+          "mask_bbox_px": [
+            123,
+            267,
+            194,
+            315
+          ],
+          "contours_sha256": "aa4cba218c4986f35b5d69dbfea70275d8fdfafc25f06d7f571250f6d412efe1"
+        }
+      }
+    ],
+    "points": [
+      {
+        "id": "endpoint_red",
+        "point_px": [
+          580,
+          184
+        ]
+      },
+      {
+        "id": "endpoint_blue",
+        "point_px": [
+          449,
+          300
+        ]
+      },
+      {
+        "id": "cross_red",
+        "point_px": [
+          419,
+          177
+        ],
+        "description": "Horizontal track coordinate of the visible platform left edge"
+      }
+    ],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "783a42166b70cf11441efd6f713b146cd906b690bb38079d7503b5b98ab107df",
+    "numeric_objects_by_variant": {
+      "1": [
+        "blue",
+        "red"
+      ],
+      "2": [
+        "blue",
+        "red"
+      ],
+      "3": [
+        "blue",
+        "red"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

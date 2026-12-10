@@ -1,0 +1,12 @@
+{
+  "status": "prepared",
+  "contract_hash": "af886571f645d482bfbe368a0759fe4e7db657d82c12091d72e5f55cefb39690",
+  "categories": 7,
+  "task_families": 38,
+  "blender_base_scenes": 76,
+  "initial_images": 304,
+  "episodes": 1064,
+  "numeric_scenes": 248,
+  "verified_numeric_scenes": 248,
+  "first_frame_validation_complete": true
+}

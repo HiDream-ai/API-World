@@ -1,0 +1,16 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "CP05_lab_01": {
+      "duration_seconds": 3.041667
+    },
+    "CP05_lab_02": {
+      "duration_seconds": 3.041667
+    },
+    "CP05_lab_03": {
+      "duration_seconds": 3.041667
+    }
+  }
+}

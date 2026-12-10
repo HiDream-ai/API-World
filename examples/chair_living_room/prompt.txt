@@ -1,0 +1,8 @@
+Chunk 1:
+Turn the camera left to look at the left wall. While the camera turns away, the man picks up the wooden chair with the red white-cross cushion and carries it around the wooden side table toward the right wall. Preserve the off-camera carrying state at the end of this chunk, while the side table, blue vase with white flowers, and all other furniture remain in place.
+
+Chunk 2:
+Turn back right from the left wall to return to the initial front-facing camera position, orientation, and field of view, without resetting the moved chair or man to their initial positions. Meanwhile, the man finishes carrying the wooden chair and red white-cross cushion off-camera and sets them down stably beside the right wall. The side table, blue vase with white flowers, and all other furniture remain in place.
+
+Chunk 3:
+Smoothly turn the camera right by about 60 degrees from the front-facing view to look toward the right wall, showing the wooden chair with the red white-cross cushion resting in its new spot and the man standing naturally beside it. Keep the camera position, pitch, and field of view unchanged, and keep the side table, vase, and all other furniture in place.

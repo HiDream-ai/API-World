@@ -1,0 +1,16 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "TC02_lab02_01": {
+      "duration_seconds": 3.75
+    },
+    "TC02_lab02_02": {
+      "duration_seconds": 5.166667
+    },
+    "TC02_lab02_03": {
+      "duration_seconds": 5.875
+    }
+  }
+}

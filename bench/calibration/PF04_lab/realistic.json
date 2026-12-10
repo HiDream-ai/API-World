@@ -1,0 +1,290 @@
+{
+  "scene_id": "PF04_lab",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/PF04_lab/first_frame.png",
+  "image_sha256": "0bf74cf13793afce9894514070058dd811178c224381506a67c3cfc54f5734d5",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "ruler",
+        "points_px": [
+          [
+            148.0,
+            192.5
+          ],
+          [
+            186.5,
+            192.0
+          ],
+          [
+            223.5,
+            194.25
+          ],
+          [
+            262.5,
+            193.0
+          ],
+          [
+            300.75,
+            190.5
+          ],
+          [
+            339.0,
+            193.0
+          ],
+          [
+            377.5,
+            194.75
+          ],
+          [
+            416.0,
+            193.0
+          ],
+          [
+            454.0,
+            193.0
+          ],
+          [
+            492.5,
+            191.0
+          ],
+          [
+            530.75,
+            193.25
+          ],
+          [
+            568.75,
+            192.0
+          ],
+          [
+            607.0,
+            193.0
+          ],
+          [
+            645.0,
+            192.0
+          ],
+          [
+            683.5,
+            192.5
+          ],
+          [
+            721.5,
+            193.0
+          ]
+        ],
+        "visible": true,
+        "coplanar": true,
+        "axis": "x",
+        "unit": "cm",
+        "labels": [
+          "20",
+          "40",
+          "60",
+          "80",
+          "100",
+          "120",
+          "140",
+          "160",
+          "180",
+          "200",
+          "220",
+          "240",
+          "260",
+          "280",
+          "300",
+          "320"
+        ]
+      },
+      {
+        "id": "body",
+        "points_px": [
+          [
+            129.0,
+            248.0
+          ],
+          [
+            167.0,
+            248.0
+          ]
+        ],
+        "visible": true,
+        "coplanar": true,
+        "axis": "x",
+        "labels": [],
+        "unit": "",
+        "axis_verified": true,
+        "approximation": "weak_perspective_1d",
+        "assumptions": [
+          "fixed_camera",
+          "approximately_constant_imaging_depth",
+          "rigid_complete_reference",
+          "declared_side_view_with_visible_axis"
+        ],
+        "objects": [],
+        "orientation_known": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "green",
+        "bbox_px": [
+          128,
+          225,
+          168,
+          272
+        ],
+        "seed_px": [
+          148.0,
+          248.5
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              131,
+              226
+            ],
+            [
+              131,
+              229
+            ],
+            [
+              130,
+              230
+            ],
+            [
+              130,
+              238
+            ],
+            [
+              129,
+              239
+            ],
+            [
+              129,
+              248
+            ],
+            [
+              130,
+              249
+            ],
+            [
+              130,
+              268
+            ],
+            [
+              131,
+              269
+            ],
+            [
+              131,
+              270
+            ],
+            [
+              166,
+              270
+            ],
+            [
+              166,
+              267
+            ],
+            [
+              167,
+              266
+            ],
+            [
+              167,
+              262
+            ],
+            [
+              166,
+              261
+            ],
+            [
+              166,
+              260
+            ],
+            [
+              167,
+              259
+            ],
+            [
+              167,
+              244
+            ],
+            [
+              166,
+              243
+            ],
+            [
+              166,
+              228
+            ],
+            [
+              167,
+              227
+            ],
+            [
+              166,
+              226
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 1691,
+          "mask_bbox_px": [
+            129,
+            226,
+            167,
+            270
+          ],
+          "contours_sha256": "2a70a8da074e146d35c50188025ac47b87a3296c7fea416bde699f0c2dc8bcc7"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": []
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "0cb4c784208786e0dde514aaeb4aa3e3161b017f61be35e3d2eb83f1f5c65c64",
+    "numeric_objects_by_variant": {
+      "1": [
+        "green"
+      ],
+      "2": [
+        "green"
+      ],
+      "3": [
+        "green"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

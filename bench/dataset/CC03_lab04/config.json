@@ -1,0 +1,19 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "CC03_lab04_01": {
+      "duration_seconds": 7.291667
+    },
+    "CC03_lab04_02": {
+      "duration_seconds": 7.291667
+    },
+    "CC03_lab04_03": {
+      "duration_seconds": 7.291667
+    },
+    "CC03_lab04_04": {
+      "duration_seconds": 7.291667
+    }
+  }
+}

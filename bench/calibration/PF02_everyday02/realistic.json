@@ -1,0 +1,90 @@
+{
+  "scene_id": "PF02_everyday02",
+  "review_status": "verified",
+  "reviewer": "Visual structure review and production SAM3",
+  "image": "dataset/PF02_everyday02/first_frame.png",
+  "image_sha256": "cf289abfda77e143e416670520fb208d91422f3e0de1906c5cae7d3df12a76ec",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "diameter",
+        "points_px": [
+          [
+            407.5,
+            104.7
+          ],
+          [
+            407.5,
+            136.7
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "ball",
+        "bbox_px": [
+          391,
+          104.7,
+          424,
+          137.0
+        ],
+        "seed_px": [
+          407.5,
+          120.6
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": []
+      }
+    ],
+    "points": [],
+    "segments": [
+      {
+        "id": "ground",
+        "points_px": [
+          [
+            137,
+            448
+          ],
+          [
+            680,
+            448
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "annotation_source": {
+    "path": "calibration/PF02_everyday/realistic.json",
+    "sha256": "51690ab56d45af13bc334b4d7d92e2603ef9e097cac0639a3b9d1473dfc3446b"
+  },
+  "registration": {
+    "method": "red ball silhouette and receiving surface measured on the new image"
+  },
+  "verified_episode_ids": [
+    "PF02_everyday02_01",
+    "PF02_everyday02_02",
+    "PF02_everyday02_03"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "scene_id": "PF05_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/PF05_everyday/first_frame.png",
+  "image_sha256": "b09d8ddf5434688e3b479c30d8b6ff87390ec7e67ee72f9c19e73724df779988",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "body",
+        "points_px": [
+          [
+            379,
+            237.0
+          ],
+          [
+            402,
+            237.0
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "red",
+        "bbox_px": [
+          379,
+          224,
+          402,
+          250
+        ],
+        "seed_px": [
+          390.5,
+          237.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              382,
+              224
+            ],
+            [
+              381,
+              225
+            ],
+            [
+              381,
+              227
+            ],
+            [
+              380,
+              228
+            ],
+            [
+              380,
+              247
+            ],
+            [
+              381,
+              248
+            ],
+            [
+              381,
+              249
+            ],
+            [
+              399,
+              249
+            ],
+            [
+              401,
+              247
+            ],
+            [
+              400,
+              246
+            ],
+            [
+              400,
+              245
+            ],
+            [
+              401,
+              244
+            ],
+            [
+              401,
+              225
+            ],
+            [
+              400,
+              224
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 559,
+          "mask_bbox_px": [
+            380,
+            224,
+            401,
+            249
+          ],
+          "contours_sha256": "ea6c8470cdc84aeac5e31baafaad0fd2eb2f39903e34b41008416139e5d7fb6b"
+        }
+      },
+      {
+        "id": "blue",
+        "bbox_px": [
+          431,
+          223,
+          455,
+          251
+        ],
+        "seed_px": [
+          443.0,
+          237.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              435,
+              224
+            ],
+            [
+              434,
+              225
+            ],
+            [
+              434,
+              246
+            ],
+            [
+              433,
+              247
+            ],
+            [
+              433,
+              248
+            ],
+            [
+              434,
+              248
+            ],
+            [
+              435,
+              249
+            ],
+            [
+              452,
+              249
+            ],
+            [
+              454,
+              247
+            ],
+            [
+              454,
+              226
+            ],
+            [
+              452,
+              224
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 540,
+          "mask_bbox_px": [
+            433,
+            224,
+            454,
+            249
+          ],
+          "contours_sha256": "012054832f5bf4d6b246f883c81955128f559d3661efbe490cf4d74361b0f45c"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "43dc5f7485b9f6d712adc2ae91c810fa29e6adac78b57773d5f582bbf087b0fd",
+    "numeric_objects_by_variant": {
+      "1": [
+        "blue",
+        "red"
+      ],
+      "2": [
+        "blue",
+        "red"
+      ],
+      "3": [
+        "blue",
+        "red"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

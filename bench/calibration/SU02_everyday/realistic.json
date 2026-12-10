@@ -1,0 +1,330 @@
+{
+  "scene_id": "SU02_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/SU02_everyday/first_frame.png",
+  "image_sha256": "36c99a1d052660aef6683408d420ce7c7bc1b215258439376ae67047ddc673eb",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "grid",
+        "points_px": [
+          [
+            275.0167541503906,
+            25.016525268554688
+          ],
+          [
+            632.9832153320312,
+            25.016529083251953
+          ],
+          [
+            632.9832153320312,
+            377.98345947265625
+          ],
+          [
+            275.01678466796875,
+            377.98345947265625
+          ]
+        ],
+        "visible": true,
+        "coplanar": true,
+        "axis": "x",
+        "labels": [],
+        "unit": "",
+        "axis_verified": false,
+        "approximation": null,
+        "assumptions": [],
+        "objects": [],
+        "orientation_known": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "red",
+        "bbox_px": [
+          315,
+          299,
+          360,
+          345
+        ],
+        "seed_px": [
+          337.5,
+          322.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              319,
+              302
+            ],
+            [
+              318,
+              303
+            ],
+            [
+              316,
+              303
+            ],
+            [
+              316,
+              324
+            ],
+            [
+              317,
+              325
+            ],
+            [
+              317,
+              329
+            ],
+            [
+              316,
+              330
+            ],
+            [
+              316,
+              331
+            ],
+            [
+              317,
+              332
+            ],
+            [
+              316,
+              333
+            ],
+            [
+              316,
+              343
+            ],
+            [
+              317,
+              344
+            ],
+            [
+              318,
+              344
+            ],
+            [
+              319,
+              345
+            ],
+            [
+              341,
+              345
+            ],
+            [
+              342,
+              344
+            ],
+            [
+              346,
+              344
+            ],
+            [
+              347,
+              345
+            ],
+            [
+              354,
+              345
+            ],
+            [
+              355,
+              344
+            ],
+            [
+              357,
+              344
+            ],
+            [
+              357,
+              318
+            ],
+            [
+              358,
+              317
+            ],
+            [
+              358,
+              304
+            ],
+            [
+              356,
+              302
+            ],
+            [
+              350,
+              302
+            ],
+            [
+              349,
+              303
+            ],
+            [
+              325,
+              303
+            ],
+            [
+              324,
+              302
+            ]
+          ]
+        ],
+        "sam_box_prompt": true,
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 1815,
+          "mask_bbox_px": [
+            316,
+            302,
+            358,
+            345
+          ],
+          "contours_sha256": "575e9f3c5bcb8fff4c98e7044e9c3d67d398316625c52a858ffe7bcab1d457de"
+        }
+      },
+      {
+        "id": "blue",
+        "bbox_px": [
+          434,
+          299,
+          480,
+          346
+        ],
+        "seed_px": [
+          457.0,
+          322.5
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              437,
+              303
+            ],
+            [
+              436,
+              304
+            ],
+            [
+              436,
+              306
+            ],
+            [
+              435,
+              307
+            ],
+            [
+              435,
+              317
+            ],
+            [
+              436,
+              318
+            ],
+            [
+              436,
+              344
+            ],
+            [
+              437,
+              345
+            ],
+            [
+              475,
+              345
+            ],
+            [
+              476,
+              344
+            ],
+            [
+              476,
+              319
+            ],
+            [
+              477,
+              318
+            ],
+            [
+              477,
+              305
+            ],
+            [
+              476,
+              304
+            ],
+            [
+              476,
+              303
+            ]
+          ]
+        ],
+        "sam_box_prompt": true,
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 1785,
+          "mask_bbox_px": [
+            435,
+            303,
+            477,
+            345
+          ],
+          "contours_sha256": "33e18e970f0c877c6c36b14d336fce90287ce7b9560db47129b549c336fbaa80"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "grid"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "f05262c9b223feb620090590758f0d5d6be0a0d860db7acd8bf693aa0638fdda",
+    "numeric_objects_by_variant": {
+      "1": [
+        "blue",
+        "red"
+      ],
+      "2": [
+        "blue",
+        "red"
+      ],
+      "3": [
+        "blue",
+        "red"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

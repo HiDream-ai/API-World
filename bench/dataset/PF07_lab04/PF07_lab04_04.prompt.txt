@@ -1,0 +1,1 @@
+Keep the camera fixed. Direct side view of a rigid wheel on a horizontal surface, with a radius of 0.10 m. Start from rest. Between t=1 s and t=9 s, roll the wheel to the right along the surface without slipping through a total angle of 270 degrees. Then stop it.

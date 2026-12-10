@@ -1,0 +1,706 @@
+{
+  "scene_id": "TC04_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/TC04_everyday/first_frame.png",
+  "image_sha256": "b8a19e79b32d092c1b845741227e40166ae2eb83273637f05a9a0601c242d7d4",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "red_car",
+        "points_px": [
+          [
+            222,
+            240
+          ],
+          [
+            268,
+            240
+          ],
+          [
+            268,
+            217
+          ],
+          [
+            222,
+            217
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "red",
+        "bbox_px": [
+          220,
+          212,
+          270,
+          243
+        ],
+        "seed_px": [
+          245.0,
+          227.5
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              235,
+              214
+            ],
+            [
+              234,
+              215
+            ],
+            [
+              224,
+              215
+            ],
+            [
+              223,
+              216
+            ],
+            [
+              221,
+              216
+            ],
+            [
+              221,
+              218
+            ],
+            [
+              220,
+              219
+            ],
+            [
+              221,
+              220
+            ],
+            [
+              220,
+              221
+            ],
+            [
+              220,
+              226
+            ],
+            [
+              221,
+              227
+            ],
+            [
+              220,
+              228
+            ],
+            [
+              220,
+              229
+            ],
+            [
+              221,
+              230
+            ],
+            [
+              220,
+              231
+            ],
+            [
+              220,
+              235
+            ],
+            [
+              222,
+              237
+            ],
+            [
+              223,
+              237
+            ],
+            [
+              224,
+              238
+            ],
+            [
+              225,
+              238
+            ],
+            [
+              226,
+              239
+            ],
+            [
+              227,
+              239
+            ],
+            [
+              228,
+              238
+            ],
+            [
+              264,
+              238
+            ],
+            [
+              265,
+              237
+            ],
+            [
+              267,
+              237
+            ],
+            [
+              267,
+              236
+            ],
+            [
+              268,
+              235
+            ],
+            [
+              268,
+              220
+            ],
+            [
+              267,
+              219
+            ],
+            [
+              267,
+              216
+            ],
+            [
+              266,
+              215
+            ],
+            [
+              242,
+              215
+            ],
+            [
+              241,
+              214
+            ],
+            [
+              239,
+              214
+            ],
+            [
+              238,
+              215
+            ],
+            [
+              237,
+              214
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 1155,
+          "mask_bbox_px": [
+            220,
+            214,
+            268,
+            239
+          ],
+          "contours_sha256": "1c0fc4dd4137b998de04a2412ad9622e583f256faa38960c70d737ebda4c5e1e"
+        }
+      },
+      {
+        "id": "blue",
+        "bbox_px": [
+          404,
+          370,
+          431,
+          424
+        ],
+        "seed_px": [
+          417.5,
+          397.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              409,
+              373
+            ],
+            [
+              408,
+              374
+            ],
+            [
+              407,
+              374
+            ],
+            [
+              406,
+              375
+            ],
+            [
+              406,
+              377
+            ],
+            [
+              405,
+              378
+            ],
+            [
+              405,
+              393
+            ],
+            [
+              406,
+              394
+            ],
+            [
+              405,
+              395
+            ],
+            [
+              405,
+              396
+            ],
+            [
+              406,
+              397
+            ],
+            [
+              405,
+              398
+            ],
+            [
+              405,
+              399
+            ],
+            [
+              406,
+              400
+            ],
+            [
+              405,
+              401
+            ],
+            [
+              405,
+              406
+            ],
+            [
+              406,
+              407
+            ],
+            [
+              405,
+              408
+            ],
+            [
+              405,
+              420
+            ],
+            [
+              406,
+              421
+            ],
+            [
+              406,
+              422
+            ],
+            [
+              407,
+              423
+            ],
+            [
+              426,
+              423
+            ],
+            [
+              427,
+              422
+            ],
+            [
+              428,
+              422
+            ],
+            [
+              428,
+              413
+            ],
+            [
+              429,
+              412
+            ],
+            [
+              428,
+              411
+            ],
+            [
+              428,
+              403
+            ],
+            [
+              429,
+              402
+            ],
+            [
+              428,
+              401
+            ],
+            [
+              428,
+              395
+            ],
+            [
+              427,
+              394
+            ],
+            [
+              428,
+              393
+            ],
+            [
+              428,
+              377
+            ],
+            [
+              427,
+              376
+            ],
+            [
+              427,
+              375
+            ],
+            [
+              426,
+              374
+            ],
+            [
+              424,
+              374
+            ],
+            [
+              423,
+              373
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 1197,
+          "mask_bbox_px": [
+            405,
+            373,
+            429,
+            423
+          ],
+          "contours_sha256": "9896233844d6e9d8f0166cb60830dd242d0a30e9b92841f67851446b943e407b"
+        }
+      },
+      {
+        "id": "green",
+        "bbox_px": [
+          270,
+          80,
+          321,
+          131
+        ],
+        "seed_px": [
+          295.5,
+          105.5
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              287,
+              82
+            ],
+            [
+              286,
+              83
+            ],
+            [
+              284,
+              83
+            ],
+            [
+              280,
+              87
+            ],
+            [
+              280,
+              88
+            ],
+            [
+              278,
+              90
+            ],
+            [
+              277,
+              90
+            ],
+            [
+              277,
+              91
+            ],
+            [
+              275,
+              93
+            ],
+            [
+              274,
+              93
+            ],
+            [
+              272,
+              95
+            ],
+            [
+              272,
+              98
+            ],
+            [
+              273,
+              99
+            ],
+            [
+              273,
+              100
+            ],
+            [
+              278,
+              105
+            ],
+            [
+              279,
+              105
+            ],
+            [
+              280,
+              106
+            ],
+            [
+              280,
+              107
+            ],
+            [
+              281,
+              108
+            ],
+            [
+              282,
+              108
+            ],
+            [
+              283,
+              109
+            ],
+            [
+              283,
+              110
+            ],
+            [
+              284,
+              110
+            ],
+            [
+              291,
+              117
+            ],
+            [
+              291,
+              118
+            ],
+            [
+              292,
+              119
+            ],
+            [
+              292,
+              120
+            ],
+            [
+              297,
+              125
+            ],
+            [
+              298,
+              125
+            ],
+            [
+              302,
+              129
+            ],
+            [
+              304,
+              129
+            ],
+            [
+              311,
+              122
+            ],
+            [
+              312,
+              122
+            ],
+            [
+              313,
+              121
+            ],
+            [
+              313,
+              120
+            ],
+            [
+              317,
+              116
+            ],
+            [
+              317,
+              113
+            ],
+            [
+              316,
+              112
+            ],
+            [
+              316,
+              111
+            ],
+            [
+              307,
+              102
+            ],
+            [
+              306,
+              102
+            ],
+            [
+              300,
+              96
+            ],
+            [
+              300,
+              95
+            ],
+            [
+              293,
+              88
+            ],
+            [
+              293,
+              87
+            ],
+            [
+              292,
+              87
+            ],
+            [
+              291,
+              86
+            ],
+            [
+              291,
+              85
+            ],
+            [
+              290,
+              85
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 1083,
+          "mask_bbox_px": [
+            272,
+            82,
+            317,
+            129
+          ],
+          "contours_sha256": "9d5906c3e9c32a9fbcfc64c2ab999b2e36575d2546ca83c3e320c7a1be6da069"
+        }
+      }
+    ],
+    "points": [
+      {
+        "id": "endpoint_red",
+        "point_px": [
+          608,
+          227
+        ]
+      },
+      {
+        "id": "endpoint_blue",
+        "point_px": [
+          416,
+          31
+        ]
+      },
+      {
+        "id": "endpoint_green",
+        "point_px": [
+          555,
+          367
+        ]
+      }
+    ],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "4eb10d02cfca364b56494a7ff8b3acd22459cd4a905170234a2dc0fd6b13ad3c",
+    "numeric_objects_by_variant": {
+      "1": [
+        "blue",
+        "green",
+        "red"
+      ],
+      "2": [
+        "blue",
+        "green",
+        "red"
+      ],
+      "3": [
+        "blue",
+        "green",
+        "red"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

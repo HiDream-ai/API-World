@@ -1,0 +1,19 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "TC03_everyday04_01": {
+      "duration_seconds": 4.458333
+    },
+    "TC03_everyday04_02": {
+      "duration_seconds": 4.458333
+    },
+    "TC03_everyday04_03": {
+      "duration_seconds": 5.166667
+    },
+    "TC03_everyday04_04": {
+      "duration_seconds": 5.958333
+    }
+  }
+}

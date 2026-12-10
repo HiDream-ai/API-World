@@ -1,0 +1,16 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "SU01_everyday_01": {
+      "duration_seconds": 7.291667
+    },
+    "SU01_everyday_02": {
+      "duration_seconds": 7.291667
+    },
+    "SU01_everyday_03": {
+      "duration_seconds": 7.291667
+    }
+  }
+}

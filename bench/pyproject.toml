@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-world-bench"
+version = "1.0.0"
+description = "API World Bench evaluator for instruction-driven world evolution"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "API World Model contributors" },
+]
+keywords = ["world-model", "benchmark", "video-evaluation", "physical-reasoning", "vlm", "sam3"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["av", "numpy", "scipy", "opencv-python-headless", "Pillow", "httpx", "rapidocr-onnxruntime==1.4.4", "scikit-image"]
+
+[project.urls]
+Homepage = "https://github.com/HiDream-ai/API-World"
+Repository = "https://github.com/HiDream-ai/API-World"
+Issues = "https://github.com/HiDream-ai/API-World/issues"
+
+[project.scripts]
+api-world-bench = "api_world_bench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["api_world_bench*"]

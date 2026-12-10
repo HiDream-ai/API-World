@@ -1,0 +1,452 @@
+{
+  "scene_id": "SU06_everyday",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/SU06_everyday/first_frame.png",
+  "image_sha256": "dddd8c81e6a443958bfc6a12abd5dffd94bb64a9f19ea3cef5c00ad7e3c900d3",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "tray",
+        "points_px": [
+          [
+            339,
+            404
+          ],
+          [
+            493,
+            404
+          ],
+          [
+            493,
+            348
+          ],
+          [
+            339,
+            348
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "target",
+        "bbox_px": [
+          339,
+          348,
+          493,
+          404
+        ],
+        "seed_px": [
+          416.0,
+          376.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              347,
+              348
+            ],
+            [
+              346,
+              349
+            ],
+            [
+              339,
+              349
+            ],
+            [
+              339,
+              354
+            ],
+            [
+              340,
+              355
+            ],
+            [
+              340,
+              356
+            ],
+            [
+              339,
+              357
+            ],
+            [
+              340,
+              358
+            ],
+            [
+              340,
+              359
+            ],
+            [
+              339,
+              360
+            ],
+            [
+              339,
+              361
+            ],
+            [
+              338,
+              362
+            ],
+            [
+              338,
+              363
+            ],
+            [
+              339,
+              364
+            ],
+            [
+              339,
+              366
+            ],
+            [
+              338,
+              367
+            ],
+            [
+              338,
+              394
+            ],
+            [
+              337,
+              395
+            ],
+            [
+              337,
+              396
+            ],
+            [
+              338,
+              397
+            ],
+            [
+              338,
+              399
+            ],
+            [
+              339,
+              400
+            ],
+            [
+              339,
+              401
+            ],
+            [
+              340,
+              401
+            ],
+            [
+              341,
+              402
+            ],
+            [
+              379,
+              402
+            ],
+            [
+              380,
+              403
+            ],
+            [
+              409,
+              403
+            ],
+            [
+              410,
+              402
+            ],
+            [
+              414,
+              402
+            ],
+            [
+              415,
+              403
+            ],
+            [
+              479,
+              403
+            ],
+            [
+              480,
+              402
+            ],
+            [
+              491,
+              402
+            ],
+            [
+              492,
+              401
+            ],
+            [
+              492,
+              397
+            ],
+            [
+              493,
+              396
+            ],
+            [
+              493,
+              395
+            ],
+            [
+              492,
+              394
+            ],
+            [
+              492,
+              393
+            ],
+            [
+              493,
+              392
+            ],
+            [
+              493,
+              378
+            ],
+            [
+              492,
+              377
+            ],
+            [
+              493,
+              376
+            ],
+            [
+              493,
+              375
+            ],
+            [
+              492,
+              374
+            ],
+            [
+              493,
+              373
+            ],
+            [
+              493,
+              368
+            ],
+            [
+              492,
+              367
+            ],
+            [
+              492,
+              349
+            ],
+            [
+              490,
+              349
+            ],
+            [
+              489,
+              348
+            ],
+            [
+              421,
+              348
+            ],
+            [
+              420,
+              349
+            ],
+            [
+              419,
+              349
+            ],
+            [
+              418,
+              348
+            ],
+            [
+              411,
+              348
+            ],
+            [
+              410,
+              349
+            ],
+            [
+              404,
+              349
+            ],
+            [
+              403,
+              348
+            ],
+            [
+              402,
+              348
+            ],
+            [
+              401,
+              349
+            ],
+            [
+              399,
+              349
+            ],
+            [
+              398,
+              348
+            ],
+            [
+              381,
+              348
+            ],
+            [
+              380,
+              349
+            ],
+            [
+              378,
+              349
+            ],
+            [
+              377,
+              348
+            ],
+            [
+              369,
+              348
+            ],
+            [
+              368,
+              349
+            ],
+            [
+              366,
+              349
+            ],
+            [
+              365,
+              348
+            ],
+            [
+              356,
+              348
+            ],
+            [
+              355,
+              349
+            ],
+            [
+              352,
+              349
+            ],
+            [
+              351,
+              348
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 8587,
+          "mask_bbox_px": [
+            337,
+            348,
+            493,
+            403
+          ],
+          "contours_sha256": "83aca7ddc6524cc57726cfffd51ae9b9fdb528d459e6f2a6ec7562f17c449071"
+        }
+      }
+    ],
+    "points": [],
+    "segments": [
+      {
+        "id": "obstacle_near",
+        "points_px": [
+          [
+            366,
+            222
+          ],
+          [
+            471,
+            222
+          ]
+        ]
+      },
+      {
+        "id": "obstacle_far",
+        "points_px": [
+          [
+            366,
+            202
+          ],
+          [
+            471,
+            202
+          ]
+        ]
+      },
+      {
+        "id": "exit_boundary",
+        "points_px": [
+          [
+            366,
+            202
+          ],
+          [
+            471,
+            202
+          ]
+        ]
+      }
+    ],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "480662d37cc35f4393a382295f58f1e5746fc5aebce068ec7df57afecbdaa730",
+    "numeric_objects_by_variant": {
+      "1": [
+        "target"
+      ],
+      "2": [
+        "target"
+      ],
+      "3": [
+        "target"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

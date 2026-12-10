@@ -1,0 +1,1 @@
+Keep the camera fixed. The red slider is on a horizontal straight track. The endpoint is the finish line, 0.60 m from the object’s initial center. Start from rest. At t=2 s, start moving continuously to the right for 2.5 s. At the end of that movement, align its center with the endpoint and stop.

@@ -1,0 +1,589 @@
+{
+  "scene_id": "SU04_lab",
+  "review_status": "verified",
+  "reviewer": "First-frame visual review and SAM3 verification",
+  "image": "dataset/SU04_lab/first_frame.png",
+  "image_sha256": "11713c6f7002fd2cc4da6e853120443df7d1c3bd3211491a9c3f4bf9672a5f83",
+  "observation": {
+    "frame_id": 0,
+    "view": "frontoparallel",
+    "anchors": [
+      {
+        "id": "cart",
+        "points_px": [
+          [
+            432,
+            406
+          ],
+          [
+            491,
+            406
+          ],
+          [
+            491,
+            325
+          ],
+          [
+            432,
+            325
+          ]
+        ],
+        "visible": true,
+        "coplanar": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "target",
+        "bbox_px": [
+          432,
+          325,
+          491,
+          406
+        ],
+        "seed_px": [
+          461.5,
+          365.5
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [
+          [
+            461.5,
+            406
+          ],
+          [
+            461.5,
+            325
+          ]
+        ],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              445,
+              325
+            ],
+            [
+              444,
+              326
+            ],
+            [
+              434,
+              326
+            ],
+            [
+              434,
+              340
+            ],
+            [
+              431,
+              343
+            ],
+            [
+              431,
+              344
+            ],
+            [
+              432,
+              344
+            ],
+            [
+              433,
+              345
+            ],
+            [
+              433,
+              347
+            ],
+            [
+              432,
+              348
+            ],
+            [
+              432,
+              349
+            ],
+            [
+              431,
+              350
+            ],
+            [
+              433,
+              352
+            ],
+            [
+              432,
+              353
+            ],
+            [
+              432,
+              357
+            ],
+            [
+              433,
+              358
+            ],
+            [
+              433,
+              359
+            ],
+            [
+              432,
+              360
+            ],
+            [
+              432,
+              361
+            ],
+            [
+              433,
+              362
+            ],
+            [
+              432,
+              363
+            ],
+            [
+              432,
+              364
+            ],
+            [
+              433,
+              365
+            ],
+            [
+              433,
+              368
+            ],
+            [
+              431,
+              370
+            ],
+            [
+              431,
+              371
+            ],
+            [
+              432,
+              372
+            ],
+            [
+              432,
+              376
+            ],
+            [
+              431,
+              377
+            ],
+            [
+              433,
+              379
+            ],
+            [
+              433,
+              381
+            ],
+            [
+              432,
+              382
+            ],
+            [
+              432,
+              383
+            ],
+            [
+              431,
+              384
+            ],
+            [
+              433,
+              386
+            ],
+            [
+              433,
+              387
+            ],
+            [
+              432,
+              388
+            ],
+            [
+              432,
+              389
+            ],
+            [
+              431,
+              390
+            ],
+            [
+              433,
+              392
+            ],
+            [
+              433,
+              394
+            ],
+            [
+              434,
+              395
+            ],
+            [
+              434,
+              400
+            ],
+            [
+              433,
+              401
+            ],
+            [
+              433,
+              403
+            ],
+            [
+              435,
+              405
+            ],
+            [
+              487,
+              405
+            ],
+            [
+              488,
+              404
+            ],
+            [
+              489,
+              404
+            ],
+            [
+              489,
+              394
+            ],
+            [
+              490,
+              393
+            ],
+            [
+              490,
+              386
+            ],
+            [
+              491,
+              385
+            ],
+            [
+              491,
+              383
+            ],
+            [
+              492,
+              382
+            ],
+            [
+              491,
+              382
+            ],
+            [
+              490,
+              381
+            ],
+            [
+              490,
+              361
+            ],
+            [
+              491,
+              360
+            ],
+            [
+              491,
+              357
+            ],
+            [
+              492,
+              356
+            ],
+            [
+              492,
+              355
+            ],
+            [
+              490,
+              353
+            ],
+            [
+              491,
+              352
+            ],
+            [
+              490,
+              351
+            ],
+            [
+              490,
+              341
+            ],
+            [
+              489,
+              340
+            ],
+            [
+              489,
+              327
+            ],
+            [
+              488,
+              326
+            ],
+            [
+              485,
+              326
+            ],
+            [
+              484,
+              325
+            ],
+            [
+              450,
+              325
+            ],
+            [
+              449,
+              326
+            ],
+            [
+              448,
+              326
+            ],
+            [
+              447,
+              325
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 4680,
+          "mask_bbox_px": [
+            431,
+            325,
+            492,
+            405
+          ],
+          "contours_sha256": "7ae7a1caf6b968808972e2608e211638ef212f3a1c2147e3735c1fae911d716a"
+        }
+      },
+      {
+        "id": "door",
+        "bbox_px": [
+          323,
+          251,
+          500,
+          267
+        ],
+        "seed_px": [
+          411.5,
+          259.0
+        ],
+        "bbox_source": "reviewed_visible_region",
+        "coplanar": true,
+        "heading_px": [],
+        "support_box": [],
+        "contours_px": [
+          [
+            [
+              336,
+              253
+            ],
+            [
+              335,
+              254
+            ],
+            [
+              330,
+              254
+            ],
+            [
+              329,
+              255
+            ],
+            [
+              329,
+              259
+            ],
+            [
+              330,
+              260
+            ],
+            [
+              330,
+              262
+            ],
+            [
+              331,
+              262
+            ],
+            [
+              332,
+              263
+            ],
+            [
+              444,
+              263
+            ],
+            [
+              445,
+              262
+            ],
+            [
+              455,
+              262
+            ],
+            [
+              456,
+              263
+            ],
+            [
+              460,
+              263
+            ],
+            [
+              461,
+              262
+            ],
+            [
+              469,
+              262
+            ],
+            [
+              470,
+              263
+            ],
+            [
+              473,
+              263
+            ],
+            [
+              474,
+              262
+            ],
+            [
+              481,
+              262
+            ],
+            [
+              482,
+              263
+            ],
+            [
+              495,
+              263
+            ],
+            [
+              496,
+              262
+            ],
+            [
+              497,
+              262
+            ],
+            [
+              497,
+              261
+            ],
+            [
+              498,
+              260
+            ],
+            [
+              497,
+              259
+            ],
+            [
+              497,
+              258
+            ],
+            [
+              498,
+              257
+            ],
+            [
+              498,
+              256
+            ],
+            [
+              496,
+              254
+            ],
+            [
+              337,
+              254
+            ]
+          ]
+        ],
+        "segmentation_review": {
+          "backend": "sam3",
+          "review_status": "verified",
+          "mask_area_px": 1656,
+          "mask_bbox_px": [
+            329,
+            253,
+            498,
+            263
+          ],
+          "contours_sha256": "d04e3ee291e876d3000e387382be90ae94b834aaf4c466f46750057b31dd79a3"
+        }
+      }
+    ],
+    "points": [
+      {
+        "id": "hinge",
+        "point_px": [
+          323,
+          258
+        ]
+      }
+    ],
+    "segments": [],
+    "graph": {
+      "complete": false,
+      "nodes": [],
+      "edges": [],
+      "keys": [],
+      "gates": [],
+      "walls": []
+    },
+    "reason": "Visually reviewed first-frame geometry and public dimensions",
+    "diagnostics": [],
+    "metric_isotropy": true,
+    "backend": "sam3_opencv",
+    "view_evidence": [
+      "visually reviewed orthogonal scene lines and front-facing measurement surface"
+    ]
+  },
+  "numeric_review": {
+    "revision": "20260923",
+    "task_requirements_sha256": "f458cfc8897ab01dd3d2dce9b1ce4317a263a7a88d7723d57c5287e24196d863",
+    "numeric_objects_by_variant": {
+      "1": [
+        "door",
+        "target"
+      ],
+      "2": [
+        "door",
+        "target"
+      ],
+      "3": [
+        "door",
+        "target"
+      ]
+    },
+    "initially_hidden_objects": [],
+    "scope": "first-frame object identities, complete visible extent, geometry anchors and numeric task variants",
+    "has_numeric_metrics": true,
+    "segmentation_verified": true,
+    "segmentation_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+  }
+}

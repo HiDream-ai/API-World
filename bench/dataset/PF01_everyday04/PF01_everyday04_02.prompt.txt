@@ -1,0 +1,1 @@
+Keep the camera fixed. Side view of a red transport cart on a horizontal straight track, with a length of 0.16 m along the track. Start from rest. From t=1 s to t=3 s, travel right at a constant 0.20 m/s. At t=3 s, begin smoothly braking to a stop.

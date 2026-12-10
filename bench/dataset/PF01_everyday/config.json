@@ -1,0 +1,16 @@
+{
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "episodes": {
+    "PF01_everyday_01": {
+      "duration_seconds": 3.75
+    },
+    "PF01_everyday_02": {
+      "duration_seconds": 3.75
+    },
+    "PF01_everyday_03": {
+      "duration_seconds": 3.75
+    }
+  }
+}
