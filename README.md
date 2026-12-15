@@ -130,6 +130,20 @@ Open `runs/my-model/index.html` to inspect overall and per-dimension scores, ove
 
 - **Benchmark reference:** See [bench/README.md](bench/README.md) for the 7-dimension breakdown, scoring formula, VLM judge configuration, `api-world-bench` CLI reference, output layout, and full specification docs ([evaluation protocol](bench/docs/evaluation.md), [38 task families](bench/docs/task-families.md), [benchmark construction](bench/docs/benchmark-construction.md), and [calibrations](bench/calibration/README.md)).
 
+## Citation
+
+If you find HiDream-A1 (HiDream-API-World) Model or API World Bench useful in your research,
+please consider citing our work:
+
+```bibtex
+@techreport{hidream2026apiworld,
+  title       = {HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds},
+  author      = {Ai, Hao and Cai, Qi and Chen, Jingwen and Chen, Yang and others},
+  institution = {HiDream.ai},
+  year        = {2026}
+}
+```
+
 ## License
 
 Project code and benchmark assets are released under the [MIT License](LICENSE). The Genesis-derived `genesis_smoke.py` adapter carries its upstream Apache-2.0 license notice at [api_world/templates/physics/LICENSE.genesis](api_world/templates/physics/LICENSE.genesis). The SAM 3 implementation and checkpoint are obtained separately under their upstream license terms.
