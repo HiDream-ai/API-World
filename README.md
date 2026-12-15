@@ -1,11 +1,11 @@
-# Agentic, Programmable, and Interactive World Model
+# Agentic, Programmable, and Interactive (API) World Model
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](pyproject.toml)
 [![Godot 4.3+](https://img.shields.io/badge/Godot-4.3%2B-478cbf.svg)](https://godotengine.org/)
 [![Episodes: 1,064](https://img.shields.io/badge/Episodes-1%2C064%20%2838%20Families%29-2ea44f.svg)](bench/benchmark/public.json)
 
-[Installation](#installation) · [Quickstart](#quickstart) · [API World Bench](#api-world-bench) · [Examples](examples/README.md)
+[Paper](docs/HiDream_Video.pdf) · [Installation](#installation) · [Quickstart](#quickstart) · [API World Bench](#api-world-bench) · [Examples](examples/README.md)
 
 A coding agent translates natural-language instructions (and optional reference images) into an editable Godot 4 virtual world, evolving scene states under authored behavior scripts and physical simulation to export restorable world states, camera trajectories, lossless **semantic rollouts**, native depth, and persistent **World Memory**. This repository includes both the **modeling harness** (repository root, `wa`) and **API World Bench** ([`bench/`](bench/README.md), `api-world-bench`).
 
